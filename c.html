@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Background Color Picker</title>
+  <link rel="stylesheet" href="c.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Pick a Background Color</h1>
+    <input type="color" id="colorPicker" value="#ffffff" />
+    <p>Selected Color: <span id="colorValue">#ffffff</span></p>
+  </div>
+
+  <script>
+    const colorPicker = document.getElementById('colorPicker');
+    const colorValue = document.getElementById('colorValue');
+
+    colorPicker.addEventListener('input', () => {
+      document.body.style.backgroundColor = colorPicker.value;
+      colorValue.textContent = colorPicker.value;
+    });
+  </script>
+
+</body>
+</html>
